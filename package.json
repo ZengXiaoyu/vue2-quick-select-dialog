@@ -1,0 +1,70 @@
+{
+  "name": "vue2-quick-select-dialog",
+  "version": "1.0.0",
+  "description": "A business-agnostic Vue 2.7 + Element UI dialog component for quickly selecting and echoing data (single/multiple), with searchable table, pagination and a live selected-list.",
+  "type": "module",
+  "main": "dist/quick-select.umd.cjs",
+  "module": "dist/quick-select.js",
+  "style": "dist/quick-select.css",
+  "unpkg": "dist/quick-select.umd.cjs",
+  "exports": {
+    ".": {
+      "import": "./dist/quick-select.js",
+      "require": "./dist/quick-select.umd.cjs"
+    },
+    "./style.css": "./dist/quick-select.css",
+    "./dist/style.css": "./dist/quick-select.css"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "sideEffects": [
+    "*.css",
+    "*.vue"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "vue",
+    "vue2",
+    "element-ui",
+    "select",
+    "picker",
+    "dialog",
+    "table-select",
+    "data-picker"
+  ],
+  "author": "ZengXiaoyu <1993.itiswritten@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZengXiaoyu/vue2-quick-select-dialog"
+  },
+  "homepage": "https://github.com/ZengXiaoyu/vue2-quick-select-dialog",
+  "bugs": {
+    "url": "https://github.com/ZengXiaoyu/vue2-quick-select-dialog/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "peerDependencies": {
+    "element-ui": "^2.15.0",
+    "vue": "^2.7.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue2": "^2.3.3",
+    "element-ui": "^2.15.14",
+    "sass": "^1.77.0",
+    "vite": "^5.4.0",
+    "vue": "^2.7.16"
+  }
+}
